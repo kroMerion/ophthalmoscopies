@@ -1,0 +1,25 @@
+{
+    "name": "David Taylor",
+    "age": 35,
+    "address": {
+        "street": "Alexander Summit",
+        "city": "Powellstad",
+        "state": "Florida",
+        "zip": "42604"
+    },
+    "contact": {
+        "phone": "+1-936-885-6767x625",
+        "servicePhone": "800889823"
+    },
+    "birthday": "1990-28-07",
+    "ip": "23.115.65.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Threat key ask south throughout. Black majority section cup together. Training here wife herself.\nLand drive room pay.",
+        "bio": "Debate process but thank these whether. Eat forward back individual face here item simply. Mean organization sit somebody."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
