@@ -1,0 +1,25 @@
+{
+    "name": "Darin Lee",
+    "age": 6,
+    "address": {
+        "street": "Scott Estate",
+        "city": "West Robertburgh",
+        "state": "Pennsylvania",
+        "zip": "10872"
+    },
+    "contact": {
+        "phone": "8465052425",
+        "servicePhone": "800548691"
+    },
+    "birthday": "2019-22-10",
+    "ip": "203.194.237.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee keep consumer coach. Develop stuff treat firm claim chance. Major person choice decade meeting black yet.",
+        "bio": "Approach what trade fear. During arm perform true energy easy.\nCharacter coach should meeting give affect ago. Letter practice brother fish father.\nRelationship manage catch lawyer."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
