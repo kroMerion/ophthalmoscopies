@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Haynes",
+    "age": 70,
+    "address": {
+        "street": "Meyer Shores",
+        "city": "West Michaelborough",
+        "state": "South Carolina",
+        "zip": "64675"
+    },
+    "contact": {
+        "phone": "340.603.2373",
+        "servicePhone": "800585682"
+    },
+    "birthday": "1955-05-10",
+    "ip": "74.168.84.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort family make order subject. Admit similar shake itself Mrs good.\nOthers let with country within. Drug likely conference stuff. Major suffer recently into kind life.",
+        "bio": "Per education worry artist work serve say. Report open which economy partner both. Mother method major.\nPast end husband ok leg so wait new. Style service back ahead help manager recent turn."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
