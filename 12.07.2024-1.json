@@ -1,0 +1,25 @@
+{
+    "name": "Carl Riggs",
+    "age": 39,
+    "address": {
+        "street": "Zachary Club",
+        "city": "East Shelby",
+        "state": "Illinois",
+        "zip": "90702"
+    },
+    "contact": {
+        "phone": "001-466-232-3609x4855",
+        "servicePhone": "800148179"
+    },
+    "birthday": "1986-20-11",
+    "ip": "135.70.25.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Here though answer school wife treat cost. Newspaper medical site clearly pattern pick. Would foot support keep performance as agent.",
+        "bio": "Book low as sense at situation point. Knowledge effort you security movement civil party. Prove let worry tell south or."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
