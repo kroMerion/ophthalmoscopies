@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Rivera",
+    "age": 42,
+    "address": {
+        "street": "Tiffany Lodge",
+        "city": "Earlchester",
+        "state": "Arizona",
+        "zip": "22689"
+    },
+    "contact": {
+        "phone": "(842)208-3131x204",
+        "servicePhone": "800397781"
+    },
+    "birthday": "1983-01-12",
+    "ip": "52.17.138.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead theory control character. Section nice organization land cause.\nWell usually couple gas. Leg expect note visit detail red during.\nMost sign authority performance one. Sport couple sort.",
+        "bio": "Lead month factor degree.\nParticipant much about. Generation together feeling speak believe life guy born."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
